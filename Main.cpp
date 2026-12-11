@@ -154,7 +154,9 @@ void __fastcall TMainForm::btnEncryptClick(TObject *Sender)
 void __fastcall TMainForm::btnClearClick(TObject *Sender)
 {
 	MemoPlain->Clear();
-    MemoEncrypted->Clear();
+	MemoEncrypted->Clear();
+	lblLenPlain->Caption = MemoPlain->GetTextLen();
+	lblLenEnco->Caption = MemoEncrypted->GetTextLen();
 }
 //---------------------------------------------------------------------------
 void __fastcall TMainForm::FormCreate(TObject *Sender)
@@ -230,6 +232,18 @@ void __fastcall TMainForm::MemoPlainKeyUp(TObject *Sender, WORD &Key, TShiftStat
 
 void __fastcall TMainForm::MemoEncryptedKeyUp(TObject *Sender, WORD &Key, TShiftState Shift)
 
+{
+    lblLenEnco->Caption = MemoEncrypted->GetTextLen();
+}
+//---------------------------------------------------------------------------
+
+void __fastcall TMainForm::MemoPlainChange(TObject *Sender)
+{
+    lblLenPlain->Caption = MemoPlain->GetTextLen();
+}
+//---------------------------------------------------------------------------
+
+void __fastcall TMainForm::MemoEncryptedChange(TObject *Sender)
 {
     lblLenEnco->Caption = MemoEncrypted->GetTextLen();
 }

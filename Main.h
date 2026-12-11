@@ -36,6 +36,8 @@ __published:	// IDE-managed Components
 	void __fastcall inputSelectedCipherChange(TObject *Sender);
 	void __fastcall MemoPlainKeyUp(TObject *Sender, WORD &Key, TShiftState Shift);
 	void __fastcall MemoEncryptedKeyUp(TObject *Sender, WORD &Key, TShiftState Shift);
+	void __fastcall MemoPlainChange(TObject *Sender);
+	void __fastcall MemoEncryptedChange(TObject *Sender);
 
 
 
