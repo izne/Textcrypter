@@ -1,35 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <BorlandProject>
-	<Transactions>
-    <Transaction>1899.12.30 00:00:00.000.878,=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Unit2.cpp</Transaction>
-    <Transaction>1899.12.30 00:00:00.000.867,=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Project3PCH1.h</Transaction>
-    <Transaction>2026.12.10 19:56:16.666,=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Project3PCH1.h</Transaction>
-    <Transaction>2026.12.10 19:56:16.676,=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Unit2.cpp</Transaction>
-    <Transaction>2026.12.10 20:23:03.520,C:\Users\izne\Documents\Embarcadero\Studio\Projects\KimiSikindePCH1.h=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Project3PCH1.h</Transaction>
-    <Transaction>2026.12.10 20:23:03.523,C:\Users\izne\Documents\Embarcadero\Studio\Projects\KimiSikinde.cbproj=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Project3.cbproj</Transaction>
-    <Transaction>2026.12.10 20:23:20.960,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Kimi-SikindePCH1.h=C:\Users\izne\Documents\Embarcadero\Studio\Projects\KimiSikindePCH1.h</Transaction>
-    <Transaction>2026.12.10 20:23:20.963,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Kimi-Sikinde.cbproj=C:\Users\izne\Documents\Embarcadero\Studio\Projects\KimiSikinde.cbproj</Transaction>
-    <Transaction>2026.12.10 20:31:12.588,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Маин.cpp=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Unit2.cpp</Transaction>
-    <Transaction>2026.12.10 20:31:12.588,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Маин.dfm=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Unit2.dfm</Transaction>
-    <Transaction>2026.12.10 20:31:12.588,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Маин.h=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Unit2.h</Transaction>
-    <Transaction>2026.12.10 20:31:20.299,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Main.dfm=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Маин.dfm</Transaction>
-    <Transaction>2026.12.10 20:31:20.299,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Main.h=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Маин.h</Transaction>
-    <Transaction>2026.12.10 20:31:20.299,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Main.cpp=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Маин.cpp</Transaction>
-    <Transaction>2026.12.10 20:32:17.488,C:\Users\izne\Documents\Embarcadero\Studio\Projects\TextcryptedPCH1.h=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Kimi-SikindePCH1.h</Transaction>
-    <Transaction>2026.12.10 20:32:17.491,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypted.cbproj=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Kimi-Sikinde.cbproj</Transaction>
-    <Transaction>2026.12.10 20:32:57.002,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypter\Main.h=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Main.h</Transaction>
-    <Transaction>2026.12.10 20:32:57.002,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypter\Main.dfm=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Main.dfm</Transaction>
-    <Transaction>2026.12.10 20:32:57.002,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypter\Main.cpp=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Main.cpp</Transaction>
-    <Transaction>2026.12.10 20:33:06.264,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypter\Textcrypter.h=C:\Users\izne\Documents\Embarcadero\Studio\Projects\TextcryptedPCH1.h</Transaction>
-    <Transaction>2026.12.10 20:34:14.641,C:\Users\izne\Documents\Embarcadero\Studio\Projects\TextcryptApp.cbproj=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypted.cbproj</Transaction>
-    <Transaction>2026.12.10 20:37:42.256,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypter\TextcryptApp.cbproj=C:\Users\izne\Documents\Embarcadero\Studio\Projects\TextcryptApp.cbproj</Transaction>
-    <Transaction>2026.12.10 20:40:53.281,=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypter\Unit1.cpp</Transaction>
-    <Transaction>2026.12.10 20:42:17.127,=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypter\File1.h</Transaction>
-    <Transaction>2026.12.10 20:42:48.848,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypter\EncryptHelper.h=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypter\File1.h</Transaction>
-    <Transaction>2026.12.10 20:42:58.872,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypter\CryptoHelper.h=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypter\EncryptHelper.h</Transaction>
-    <Transaction>2026.12.10 20:43:29.868,=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypter\File1.cpp</Transaction>
-    <Transaction>2026.12.10 20:43:40.675,C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypter\CryptoHelper.cpp=C:\Users\izne\Documents\Embarcadero\Studio\Projects\Textcrypter\File1.cpp</Transaction>
-  </Transactions>  <ProjectSortOrder AutoSort="0" SortType="0">
+  <Transactions></Transactions>
+  <ProjectSortOrder AutoSort="0" SortType="0">
     <File Path="Main.cpp"/>
     <File Path="Main.cpp"/>
     <File Path="Main.dfm"/>
