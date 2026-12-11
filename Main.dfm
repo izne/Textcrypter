@@ -3,7 +3,7 @@ object MainForm: TMainForm
   Top = 0
   BorderStyle = bsDialog
   Caption = 'Textcrypt v0.5'
-  ClientHeight = 648
+  ClientHeight = 656
   ClientWidth = 1032
   Color = clBtnFace
   Font.Charset = DEFAULT_CHARSET
@@ -26,23 +26,39 @@ object MainForm: TMainForm
   object lblCryptoLib: TLabel
     Left = 8
     Top = 8
-    Width = 69
+    Width = 21
     Height = 13
-    Caption = 'libcrypto-4.dll:'
+    Caption = 'DLL:'
   end
   object lblRemaining: TLabel
-    Left = 463
-    Top = 26
-    Width = 12
+    Left = 343
+    Top = 45
+    Width = 18
     Height = 13
-    Caption = '32'
+    Caption = 'rem'
   end
   object lblRequiredKeyLen: TLabel
     Left = 369
     Top = 45
-    Width = 88
+    Width = 75
     Height = 13
-    Caption = 'lblRequiredKeyLen'
+    Caption = 'requiredKeyLen'
+  end
+  object lblLenPlain: TLabel
+    Left = 466
+    Top = 639
+    Width = 6
+    Height = 13
+    Alignment = taRightJustify
+    Caption = '0'
+  end
+  object lblLenEnco: TLabel
+    Left = 1017
+    Top = 639
+    Width = 6
+    Height = 13
+    Alignment = taRightJustify
+    Caption = '0'
   end
   object MemoPlain: TMemo
     Left = 8
@@ -53,6 +69,7 @@ object MainForm: TMainForm
     ParentCtl3D = False
     ScrollBars = ssVertical
     TabOrder = 0
+    OnKeyUp = MemoPlainKeyUp
   end
   object btnDecrypt: TButton
     Left = 478
@@ -84,6 +101,7 @@ object MainForm: TMainForm
     ParentCtl3D = False
     ScrollBars = ssVertical
     TabOrder = 3
+    OnKeyUp = MemoEncryptedKeyUp
   end
   object btnClear: TButton
     Left = 478
@@ -109,8 +127,8 @@ object MainForm: TMainForm
       'AES-256-CBC')
   end
   object btnAbout: TButton
-    Left = 936
-    Top = 33
+    Left = 478
+    Top = 383
     Width = 75
     Height = 25
     Caption = 'About'

@@ -24,6 +24,8 @@ __published:	// IDE-managed Components
 	TLabel *lblRemaining;
 	TLabel *lblRequiredKeyLen;
 	TCheckBox *chkBase64;
+	TLabel *lblLenPlain;
+	TLabel *lblLenEnco;
 	void __fastcall btnDecryptClick(TObject *Sender);
 	void __fastcall btnEncryptClick(TObject *Sender);
 	void __fastcall btnClearClick(TObject *Sender);
@@ -32,6 +34,9 @@ __published:	// IDE-managed Components
 	void __fastcall inputSecretKeyKeyUp(TObject *Sender, WORD &Key, TShiftState Shift);
 	void __fastcall btnAboutClick(TObject *Sender);
 	void __fastcall inputSelectedCipherChange(TObject *Sender);
+	void __fastcall MemoPlainKeyUp(TObject *Sender, WORD &Key, TShiftState Shift);
+	void __fastcall MemoEncryptedKeyUp(TObject *Sender, WORD &Key, TShiftState Shift);
+
 
 
 

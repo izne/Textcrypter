@@ -161,7 +161,6 @@ void __fastcall TMainForm::FormCreate(TObject *Sender)
 {
 	inputSecretKey->Text = SECRET_KEY;
 	inputSecretKey->Color = clBtnFace;
-    lblRemaining->Caption = IntToStr(inputSecretKey->Text.Length());
 
 	try {
 		OpenSSLCrypto::PopulateCiphers(inputSelectedCipher->Items);
@@ -177,7 +176,8 @@ void __fastcall TMainForm::FormCreate(TObject *Sender)
 	}
 
     SyncLoadedDllLabel();
-    UpdateKeyLengthHint();
+	UpdateKeyLengthHint();
+    lblRemaining->Caption = IntToStr(inputSecretKey->Text.Length()) + " of";
 }
 //---------------------------------------------------------------------------
 void __fastcall TMainForm::inputSecretKeyChange(TObject *Sender)
@@ -188,7 +188,7 @@ void __fastcall TMainForm::inputSecretKeyChange(TObject *Sender)
 
 void __fastcall TMainForm::inputSecretKeyKeyUp(TObject *Sender, WORD &Key, TShiftState Shift)
 {
-    lblRemaining->Caption = IntToStr(inputSecretKey->Text.Length());
+    lblRemaining->Caption = IntToStr(inputSecretKey->Text.Length()) + " of";
 }
 //---------------------------------------------------------------------------
 
@@ -216,6 +216,22 @@ void __fastcall TMainForm::btnAboutClick(TObject *Sender)
 void __fastcall TMainForm::inputSelectedCipherChange(TObject *Sender)
 {
     UpdateKeyLengthHint();
+}
+//---------------------------------------------------------------------------
+
+
+void __fastcall TMainForm::MemoPlainKeyUp(TObject *Sender, WORD &Key, TShiftState Shift)
+
+{
+    lblLenPlain->Caption = MemoPlain->GetTextLen();
+}
+//---------------------------------------------------------------------------
+
+
+void __fastcall TMainForm::MemoEncryptedKeyUp(TObject *Sender, WORD &Key, TShiftState Shift)
+
+{
+    lblLenEnco->Caption = MemoEncrypted->GetTextLen();
 }
 //---------------------------------------------------------------------------
 
